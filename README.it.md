@@ -121,6 +121,15 @@ Il banco ricorda da solo moduli e loro ordine, strumenti compressi, cavi, tempo,
 - Audio: Chrome, Edge, Firefox, Safari recenti (AudioWorklet, con ripiego automatico se non disponibile).
 - Consigliato uno schermo largo: i due pannelli completi sono impilati e si scorre in verticale.
 
+## Progetti collegati
+
+I due strumenti esistono anche come app singole, ognuna nel suo repository:
+
+- **[S-3340](https://github.com/mrtuttle/S3340)**: synth semi-modulare (schema in stile Crave).
+- **[P-8](https://github.com/mrtuttle/P8)**: synth percussivo semi-modulare (schema in stile Edge).
+
+Suoni e sessioni esportati dalle app singole si caricano nel Banco, e viceversa.
+
 ## Crediti
 
 Sviluppato con l'assistenza dell'AI. Scelte progettuali, test e revisione finale a cura dell'autore.

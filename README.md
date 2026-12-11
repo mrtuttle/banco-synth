@@ -121,6 +121,15 @@ The Bench remembers modules and their order, collapsed instruments, cables, temp
 - Audio: recent Chrome, Edge, Firefox, Safari (AudioWorklet, with automatic fallback if unavailable).
 - A wide screen is recommended: the two complete panels are stacked and you scroll vertically.
 
+## Related projects
+
+The two instruments are also available as standalone apps, each in its own repository:
+
+- **[S-3340](https://github.com/mrtuttle/S3340)**: semi-modular synth (Crave-style layout).
+- **[P-8](https://github.com/mrtuttle/P8)**: semi-modular percussion synth (Edge-style layout).
+
+Sounds and sessions exported from the standalone apps load into the Bench, and the other way round.
+
 ## Credits
 
 Developed with the assistance of AI. Design choices, testing and final review by the author.
